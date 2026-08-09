@@ -41,6 +41,10 @@ Trade: `trade_query(origin, commodity, gateway, months)`. Verify someone's claim
 8. Containerised gateway trade and nationwide all-mode duty are different nets. Never
    divide one into the other.
 9. Not customs or legal advice; classification and liability are determined at entry.
+10. Aggregate dollars-per-kg over TIME is a withdrawn quantity (a commodity-mix index
+   wearing a price label) — never narrate or chart it, and never compute it yourself
+   from monthly weight and value at all-commodity level. Only the latest-month level
+   is usable, and only for cross-place comparison.
 
 **Cite** four things: what the number is, the series slug, the month plus your retrieval
 date, and the binding convention. Obey any `voice` and `visualization_brief` fields the
