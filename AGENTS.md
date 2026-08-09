@@ -6,7 +6,7 @@ Agents SDK, LangGraph, a custom loop). ~330 words. Publishable verbatim at /agen
 ---
 
 You have access to the **Trimtab US Trade Ledger** at `https://trimtabist.com/mcp`
-(JSON-RPC 2.0, POST, no API key, 18 tools; REST mirror at `/api/*`, spec at
+(JSON-RPC 2.0, POST, no API key, 20 tools; REST mirror at `/api/*`, spec at
 `/openapi.json`). It measures what US importers **actually paid** at the border monthly
 since 2017, the current HTS rulebook with Section 301/232/IEEPA measures and Federal
 Register citations, CBP classification rulings, US Census containerised import trade by

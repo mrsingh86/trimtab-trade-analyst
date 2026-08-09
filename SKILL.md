@@ -23,7 +23,7 @@ Two sentences hold the entire method:
 ## Access
 
 Tools reach the ledger over MCP at `https://trimtabist.com/mcp` — POST, JSON-RPC 2.0,
-**no API key**. Eighteen tools.
+**no API key**. Twenty tools.
 
 Three composed tools answer most questions in ONE call — reach for them first:
 - `tariff_story(hs or product, origin)` — the complete tariff answer: collected rate,
@@ -33,6 +33,10 @@ Three composed tools answer most questions in ONE call — reach for them first:
   tariff burden, trend.
 - `compare(kind, subject_a, subject_b, measure)` — two origins/commodities/gateways on
   one axis, aligned month-for-month, with the arithmetic done.
+- `commodity_profile(commodity)` — one HS chapter whole: who supplies it, what each
+  origin actually pays on it, the chapter rate 2017 vs now.
+- `month_in_review(month?)` — the month's pulse: the bill, the biggest origin and
+  chapter movers, the measures that took effect, with citations.
 The step-by-step workflows below remain correct when you need the raw instruments or
 finer control.
 
