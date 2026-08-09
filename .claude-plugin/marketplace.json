@@ -1,0 +1,51 @@
+{
+  "name": "trimtab",
+  "owner": {
+    "name": "Mrigank Singh",
+    "email": "mrigank@trimtabist.com",
+    "url": "https://mriganksingh.ai"
+  },
+  "metadata": {
+    "description": "The Trimtab US Trade Ledger — open, citable instruments for US tariffs, customs receipts, HS classification and containerised import trade. No API key.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "trimtab-trade-analyst",
+      "source": "./",
+      "description": "Answers US tariff, duty, HS/HTS classification and containerised-import questions from the Trimtab US Trade Ledger (open, no API key), with the ledger's house rules enforced: receipts over rulebook, the two tariff rates never conflated, withdrawn series never quoted.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Mrigank Singh",
+        "url": "https://mriganksingh.ai"
+      },
+      "homepage": "https://trimtabist.com/connect",
+      "license": "CC-BY-4.0",
+      "category": "data",
+      "keywords": [
+        "tariffs",
+        "customs",
+        "trade-data",
+        "hs-codes",
+        "hts",
+        "logistics",
+        "shipping",
+        "supply-chain",
+        "imports",
+        "cbp",
+        "section-301",
+        "mcp"
+      ],
+      "strict": false,
+      "skills": [
+        "./SKILL.md"
+      ],
+      "mcpServers": {
+        "trimtab-ledger": {
+          "type": "http",
+          "url": "https://trimtabist.com/mcp"
+        }
+      }
+    }
+  ]
+}
